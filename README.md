@@ -9,6 +9,15 @@ backend, database, authentication or file upload exists in this folder.
 - Team: *Jagang Mas? HIHUUU* · Case 1: Smarter Campus and Learning
 - Stack used here: **React + Vite + TypeScript + plain CSS** (no Tailwind, no UI kit, no external APIs)
 
+## AI assistance (disclosure)
+
+An AI writing assistant was used to draft and organise the semifinal proposal, and an
+**AI coding assistant** was used to help build this React UI prototype — the four screens, their
+interactions and the local dummy-data state. The team specified the requirements and reviewed,
+tested and corrected all output, and remains fully responsible for the content and implementation.
+No AI is used in the product logic itself: schedule matching is a deterministic busy-interval
+intersection, and no AI-generated statement is presented as survey or test evidence.
+
 ## What is in it
 
 | Screen | What it shows |
